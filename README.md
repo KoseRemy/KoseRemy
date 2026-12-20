@@ -22,5 +22,5 @@ Currently diving into Software Development, DevOps and cloud.
 - Seeking a graduate software engineering / DevOps role for 2027
 
 ## Get in Touch
-- LinkedIn: [remy-kassim](https://www.linkedin.com/in/remy-kassim-113020246/)
+- LinkedIn: [remy-kassim](https://www.linkedin.com/in/remy-kassim/)
 - Email: r.m.kasym@gmail.com
