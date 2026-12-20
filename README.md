@@ -1,8 +1,6 @@
 # Hello, I'm Remy
 
-I'm a Computer Science student at RMIT University, minoring in enterprise systems development.
-
-Currently diving into Software Development, DevOps and cloud.
+I'm a Computer Science student at RMIT University, minoring in enterprise systems development. Experienced in Full Stack Development, currently also diving into DevOps.
 
 ## Tools
 - **Languages:** Java, C++, Python, TypeScript, JavaScript (learning)
